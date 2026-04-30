@@ -1,0 +1,6 @@
+<button (click)="msg()">test service</button>
+<section class="products">
+  @for (item of productsList; track item.id) {
+    <app-product-card [productData]="item"></app-product-card>
+  }
+</section>
